@@ -26,6 +26,11 @@ public final class WordFrequency {
      */
     public static Map<String, Integer> countWords(List<String> words) {
         // TODO COL-3: Իրականացրու և ջնջիր հետևյալ տողը
-        throw new UnsupportedOperationException("TODO COL-3: countWords");
-    }
+LinkedHashMap<String, Integer> counts = new LinkedHashMap<>();
+
+        for (String word : words) {
+            counts.merge(word, 1, Integer::sum);
+        }
+
+        return counts;    }
 }
