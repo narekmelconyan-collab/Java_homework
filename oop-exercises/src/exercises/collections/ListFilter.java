@@ -24,7 +24,14 @@ public final class ListFilter {
      * Օրինակ.  longWords(["a", "abc", null, "hello"], 3) -> ["abc", "hello"]
      */
     public static List<String> longWords(List<String> words, int minLength) {
-        // TODO COL-1: Իրականացրու և ջնջիր հետևյալ տողը
-        throw new UnsupportedOperationException("TODO COL-1: longWords");
+       List<String> result = new ArrayList<>();
+
+        for (String word : words) {
+            if (word != null && word.length() >= minLength) {
+                result.add(word);
+            }
+        }
+
+        return result;
     }
 }
