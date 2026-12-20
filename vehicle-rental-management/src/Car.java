@@ -30,7 +30,13 @@ public class Car extends Vehicle {
         // TODO:
         // Return car information as text.
         // Include brand, model, status, number of doors, and transmission type.
-        return "";
+        String transmission = automatic ? "Automatic" : "Manual";
+
+        return "Brand: " + getBrand()
+                + ", Model: " + getModel()
+                + ", Status: " + getStatus()
+                + ", Number of doors: " + numberOfDoors
+                + ", Transmission: " + transmission;
     }
 
     @Override
@@ -38,19 +44,21 @@ public class Car extends Vehicle {
         // TODO:
         // Calculate rental price for a car.
         // Use pricePerDay * days.
-        return 0;
+        return getPricePerDay() * days;
     }
 
     @Override
     public void rent() {
         // TODO:
         // Change the car status when it is rented.
+        setStatus("RENTED");
     }
 
     @Override
     public void returnVehicle() {
         // TODO:
         // Change the car status when it is returned.
+        setStatus("AVAILABLE");
     }
 }
 
