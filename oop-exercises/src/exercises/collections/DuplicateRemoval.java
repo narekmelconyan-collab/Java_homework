@@ -29,6 +29,15 @@ public final class DuplicateRemoval {
      */
     public static List<String> removeDuplicates(List<String> items) {
         // TODO COL-2: Իրականացրու և ջնջիր հետևյալ տողը
-        throw new UnsupportedOperationException("TODO COL-2: removeDuplicates");
+          LinkedHashSet<String> set = new LinkedHashSet<>();
+
+        for (String item : items) {
+            if (item != null) {
+                set.add(item);
+            }
+        }
+
+        return new ArrayList<>(set);
+    }
     }
 }
