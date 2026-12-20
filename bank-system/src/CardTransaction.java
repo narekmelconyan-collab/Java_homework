@@ -31,7 +31,6 @@ public class CardTransaction implements Transaction {
         // 2. Check that the card is not BLOCKED
         // 3. Check that balance is enough
         // 4. Subtract amount from card balance
-                    throws BankTransactionException, InsufficientFundsException {
 
         if (!(account instanceof CardAccount)) {
             throw new BankTransactionException("Account must be a CardAccount!");
@@ -63,7 +62,6 @@ public class CardTransaction implements Transaction {
         // 3. Check that the target card is not BLOCKED
         // 4. Check that source card balance is enough
         // 5. Move money from source card to target card
-            throws BankTransactionException, InsufficientFundsException {
 
         if (!(fromAccount instanceof CardAccount) ||
                 !(toAccount instanceof CardAccount)) {
